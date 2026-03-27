@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Frases Motivacionais | Cafe & Dev</title>
+    <meta name="api-url" content="http://localhost:8080/api/frase">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <span class="eyebrow">Cafe + Codigo + Motivacao</span>
+        <h1>Sua dose diaria de inspiracao para codar</h1>
+        <p class="subtitle">Clique no botao e busque uma frase direto da sua API Java no Railway.</p>
+
+        <section id="phrase-display" class="phrase-box" aria-live="polite">
+            Clique no botao para uma frase inspiradora.
+        </section>
+
+        <button id="generate-button" type="button">Gerar nova frase</button>
+        <p class="hint"> <code>aqui </code>. URL do Railway.</p>
+        <p class="hint">Desenvolvido por Amanda Reis.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

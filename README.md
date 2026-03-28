@@ -2,6 +2,10 @@
 
 Projeto com frontend estatico e backend Java Spring Boot.
 
+## Preview
+
+![Preview do projeto](./print.png)
+
 ## Estrutura
 
 - `front/`: pagina HTML, CSS e JavaScript para consumir a API.
@@ -32,20 +36,6 @@ O frontend le a URL da API desta meta tag:
 <meta name="api-url" content="http://localhost:8080/api/frase">
 ```
 
-Para producao, troque o `content` pela URL publicada no Railway.
+## Preview
 
-## Deploy do backend no Railway
-
-Use a pasta `demo/` como projeto Java Maven.
-
-- Build command: `./mvnw test`
-- Start command: `./mvnw spring-boot:run`
-- Variavel opcional: `app.cors.allowed-origins=https://seu-frontend.vercel.app`
-
-O Railway vai injetar `PORT`, e o app ja esta preparado para isso.
-
-## Deploy do frontend na Vercel
-
-Publique a pasta `front/` como site estatico.
-
-Antes de publicar, atualize a meta tag `api-url` em `front/index.html` com a URL final do backend no Railway.
+![Preview do projeto](./print.png)
